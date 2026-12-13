@@ -1,0 +1,12 @@
+{
+  "model_name": "model3",
+  "arsitektur": "3-32-16-4",
+  "jumlah_parameter": 724,
+  "learning_rate": 0.001,
+  "batch_size": 32,
+  "epoch_dijalankan": 100,
+  "macro_f1_val": 0.9855,
+  "accuracy_test": 0.9851200541088941,
+  "macro_f1_test": 0.9804775700417572,
+  "sklearn_version": "1.9.1"
+}

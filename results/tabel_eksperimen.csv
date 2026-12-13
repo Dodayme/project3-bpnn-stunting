@@ -1,0 +1,4 @@
+,Hidden layer,Hidden node,Learning rate,Epoch (maks),Epoch dijalankan,Batch size,Akurasi val,Macro F1 val
+model1,1,8,0.001,100,100,32,0.9582,0.9433
+model2,2,16-8,0.001,100,100,32,0.9838,0.9789
+model3,2,32-16,0.001,100,100,32,0.9887,0.9855

@@ -1,0 +1,6 @@
+,nilai
+accuracy,0.9851
+precision_macro,0.9786
+recall_macro,0.9824
+macro_f1,0.9805
+roc_auc_ovr,0.9997

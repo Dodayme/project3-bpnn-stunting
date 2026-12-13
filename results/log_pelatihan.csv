@@ -1,0 +1,4 @@
+model,arsitektur,jumlah_parameter,epoch_dijalankan,max_iter,belum_konvergen,loss_akhir,waktu_detik
+model1,3-8-4,68,100,100,True,0.10963,23.5
+model2,3-16-8-4,236,100,100,True,0.03782,30.3
+model3,3-32-16-4,724,100,100,True,0.03677,31.2

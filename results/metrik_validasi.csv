@@ -1,0 +1,4 @@
+,accuracy,precision_macro,recall_macro,macro_f1,roc_auc_ovr
+model1,0.9582,0.9503,0.9372,0.9433,0.9979
+model2,0.9838,0.978,0.9801,0.9789,0.9997
+model3,0.9887,0.9836,0.9874,0.9855,0.9998
